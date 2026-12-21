@@ -1069,9 +1069,6 @@ public partial class MainWindow : Window
 
     public void TrayShowCoffee()
     {
-        Show();
-        WindowState = WindowState.Normal;
-        Activate();
         OnCoffee(null, new RoutedEventArgs());
     }
 
@@ -2987,6 +2984,7 @@ public partial class MainWindow : Window
                 return;
             }
             Process.Start(new ProcessStartInfo { FileName = url, UseShellExecute = true });
+            StatusText.IsVisible = true;
             StatusText.Text = "Спасибо · откройте оплату";
             StatusText.Foreground = new SolidColorBrush(Color.Parse("#C8B896"));
             CoffeeOverlay.IsVisible = false;

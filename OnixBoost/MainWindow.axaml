@@ -671,7 +671,7 @@
       </Border>
     </Border>
 
-    <!-- Coffee: glass card only -->
+    <!-- Coffee: Platega SBP / card -->
     <Border x:Name="CoffeeOverlay" IsVisible="False" Background="#99050505" ZIndex="30"
             PointerPressed="OnCoffeeDimmerPressed">
       <Border Classes="glass" Width="340" Padding="20,18,20,20"

@@ -13,8 +13,8 @@ public static class CoffeeClient
     private static readonly HttpClient Http = new() { Timeout = TimeSpan.FromSeconds(25) };
     private static readonly string[] Bases =
     {
-        "https://lk.v-onix.com",
         "https://get.v-onix.com",
+        "https://lk.v-onix.com",
         "https://in.v-onix.com",
     };
 
